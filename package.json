@@ -16,7 +16,7 @@
     "validate": "npm run check && npm run format:check && npm test && npm run build"
   },
   "devDependencies": {
-    "jsdom": "30.1.3",
+    "jsdom": "31.3.0",
     "prettier": "3.10.3",
     "twig": "3.0.0"
   },
